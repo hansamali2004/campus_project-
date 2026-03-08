@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pure Green Moringa | මුරුංගා කොළ කුඩු</title>
+
+<!-- ================== STYLE ================== -->
+<style>
+:root{
+  --green:#2e7d32;
+  --dark:#1b5e20;
+  --light:#f3fbf3;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:'Segoe UI',Arial,sans-serif;
+  background:var(--light);
+  color:#333;
+}
+header{
+  background:linear-gradient(135deg,var(--green),var(--dark));
+  color:#fff;
+  padding:60px 20px;
+  text-align:center;
+}
+header h1{margin:0;font-size:2.4rem;}
+header p{margin-top:10px;font-size:1.1rem;}
+nav{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:#fff;
+  display:flex;
+  justify-content:center;
+  gap:18px;
+  padding:12px;
+  box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+nav a{
+  text-decoration:none;
+  color:var(--green);
+  font-weight:600;
+}
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:50px 20px;
+}
+.title{
+  text-align:center;
+  color:var(--green);
+  margin-bottom:30px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+.card{
+  background:#fff;
+  border-radius:16px;
+  padding:25px;
+  box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+.card img{
+  width:100%;
+  border-radius:14px;
+}
+button{
+  background:var(--green);
+  color:#fff;
+  border:none;
+  padding:14px 22px;
+  border-radius:10px;
+  font-size:1rem;
+  cursor:pointer;
+  width:100%;
+}
+button:hover{background:var(--dark);}
+input,select,textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+footer{
+  background:var(--dark);
+  color:#fff;
+  text-align:center;
+  padding:18px;
+}
+/* WhatsApp Button */
+.whatsapp{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25D366;
+  color:#fff;
+  width:60px;
+  height:60px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border-radius:50%;
+  font-size:26px;
+  text-decoration:none;
+  box-shadow:0 5px 15px rgba(0,0,0,.35);
+}
+</style>
+</head>
+<body>
+
+<!-- ================== HEADER ================== -->
+<header>
+  <h1>Pure Green Moringa</h1>
+  <p>100% Natural Moringa Powder | 100% ස්වාභාවික මුරුංගා කොළ කුඩු</p>
+</header>
+
+<!-- ================== NAV ================== -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#product">Products</a>
+  <a href="#order">Order</a>
+  <a href="#payment">Payment</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- ================== HOME ================== -->
+<section id="home">
+  <h2 class="title">Nature’s Superfood | සෞඛ්‍යයට හිතකර සුපර් ආහාරය</h2>
+  <p style="text-align:center">Daily health support from pure, chemical-free moringa leaves.</p>
+</section>
+
+<!-- ================== ABOUT ================== -->
+<section id="about">
+  <h2 class="title">About Us | අප ගැන</h2>
+  <div class="card">
+    <p><strong>English:</strong> We produce premium quality moringa powder using hygienic and traditional methods. Each batch is carefully processed and tested.</p>
+    <p><strong>සිංහල:</strong> අපි පාරම්පරික සහ සෞඛ්‍යාරක්ෂිත ක්‍රම භාවිතා කර උසස් තත්ත්වයේ මුරුංගා කොළ කුඩු නිෂ්පාදනය කරමු.</p>
+  </div>
+</section>
+
+<!-- ================== PRODUCTS ================== -->
+<section id="product">
+  <h2 class="title">Our Products | අපගේ නිෂ්පාදන</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://via.placeholder.com/500x350" alt="Moringa Powder">
+      <h3>Moringa Leaf Powder</h3>
+      <p>✔ 100% Natural<br>✔ No Chemicals</p>
+      <p><strong>Sizes:</strong> 100g | 250g | 500g</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/500x350" alt="Moringa Leaves">
+      <h3>Fresh Moringa Leaves</h3>
+      <p>Carefully harvested & shade dried for best quality.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================== ORDER ================== -->
+<section id="order">
+  <h2 class="title">Order Now | ඇණවුම් කරන්න</h2>
+  <div class="card">
+    <form onsubmit="sendWhatsApp(); return false;">
+      <input type="text" id="name" placeholder="Name / නම" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <select id="productSelect" required>
+        <option value="">Select Product</option>
+        <option>100g Moringa Powder</option>
+        <option>250g Moringa Powder</option>
+        <option>500g Moringa Powder</option>
+      </select>
+      <textarea id="address" placeholder="Address / ලිපිනය"></textarea>
+      <button type="submit">Send Order via WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================== PAYMENT ================== -->
+<section id="payment">
+  <h2 class="title">Payment Methods | ගෙවීම් ක්‍රම</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Cash on Delivery</h3>
+      <p>Pay when product is delivered.</p>
+    </div>
+    <div class="card">
+      <h3>Bank Transfer</h3>
+      <p><strong>Bank:</strong> XXXX Bank<br>
+         <strong>Account Name:</strong> Pure Green Moringa<br>
+         <strong>Account No:</strong> XXXXXXXXX</p>
+    </div>
+    <div class="card">
+      <h3>Online Payment (PayHere)</h3>
+      <p>Secure online payment coming soon.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================== CONTACT ================== -->
+<section id="contact">
+  <h2 class="title">Contact Us | අපව සම්බන්ධ කරගන්න</h2>
+  <p style="text-align:center">📞 07X XXX XXXX<br>📍 Sri Lanka<br>🚚 Island-wide Delivery</p>
+</section>
+
+<footer>
+  <p>© 2025 Pure Green Moringa | All Rights Reserved</p>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a class="whatsapp" href="https://wa.me/947XXXXXXXX" target="_blank">💬</a>
+
+<!-- ================== SCRIPT ================== -->
+<script>
+function sendWhatsApp(){
+  var name=document.getElementById('name').value;
+  var phone=document.getElementById('phone').value;
+  var product=document.getElementById('productSelect').value;
+  var address=document.getElementById('address').value;
+  var msg=`New Order%0AName: ${name}%0APhone: ${phone}%0AProduct: ${product}%0AAddress: ${address}`;
+  window.open(`https://wa.me/947XXXXXXXX?text=${msg}`,'_blank');
+}
+</script>
+
+</body>
+</html>
